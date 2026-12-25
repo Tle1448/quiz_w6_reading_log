@@ -1,0 +1,9 @@
+2026/12/25-13:40:02.802 3ca0 Recovering log #8
+2026/12/25-13:40:02.802 3ca0 Level-0 table #10: started
+2026/12/25-13:40:02.805 3ca0 Level-0 table #10: 463 bytes OK
+2026/12/25-13:40:02.814 3ca0 Delete type=0 #3
+2026/12/25-13:40:02.814 3ca0 Delete type=0 #6
+2026/12/25-13:40:02.814 3ca0 Delete type=0 #8
+2026/12/25-13:40:02.814 3ca0 Delete type=3 #2
+2026/12/25-13:40:02.814 3ca0 Delete type=3 #4
+2026/12/25-13:40:02.814 3ca0 Delete type=3 #7
